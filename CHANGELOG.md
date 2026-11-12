@@ -2,6 +2,10 @@
 
 Novedades de cada versión publicada en Google Play. Los textos son los mismos que Tita muestra dentro de la app.
 
+## 0.5.3
+
+- **Tita Pro, sin trabas** — A veces Google Play no contestaba y la pantalla de Tita Pro se quedaba girando, sin dejarte hacer nada. Ahora te aviso y podés probar de nuevo. Y si tocás "Restaurar compra" y no hay ninguna, te lo digo; si cerrás el pago sin comprar, todo vuelve a andar.
+
 ## 0.5.2
 
 - **El botón + ya no salta** — Cuando aparecía el anuncio de abajo, el botón + subía de golpe y era fácil tocar el anuncio sin querer. Ahora su lugar está guardado desde que abrís la app, así nada se mueve.
