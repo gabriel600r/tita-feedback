@@ -2,6 +2,14 @@
 
 Novedades de cada versión publicada en Google Play. Los textos son los mismos que Tita muestra dentro de la app.
 
+## 0.6.0
+
+- **Todo tu día en una sola lista** — Remedios, turnos, rutinas y cumpleaños, juntos y por hora. Cuando terminás algo, tocá el círculo y listo. Si te equivocaste, tocá "Deshacer".
+- **Contame con tus palabras** — Tocá el + y escribilo como lo dirías: "tomar la pastilla cada 8 horas por 7 días". Te muestro lo que entendí, y cambiás lo que quieras antes de guardar.
+- **Cada toma, a su hora** — Apenas suena un aviso que se repite, ya dejo preparado el próximo, aunque no abras la app. Y te digo por cuál toma del tratamiento vas.
+- **Las notas, siempre a mano** — Ahora están en la barra de abajo. Las rutinas, las categorías, el historial y los ajustes te esperan en "Más".
+- **¿Qué te gustaría que haga?** — En "Más" podés mandarme una idea o contarme si algo no anda, sin registrarte.
+
 ## 0.5.3
 
 - **Tita Pro, sin trabas** — A veces Google Play no contestaba y la pantalla de Tita Pro se quedaba girando, sin dejarte hacer nada. Ahora te aviso y podés probar de nuevo. Y si tocás "Restaurar compra" y no hay ninguna, te lo digo; si cerrás el pago sin comprar, todo vuelve a andar.

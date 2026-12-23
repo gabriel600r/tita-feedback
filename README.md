@@ -8,7 +8,7 @@
 
 Tu asistente de recordatorios con alma de abuela. Cariñosa, atenta y siempre pendiente de vos.
 
-**Versión actual: 0.5.3** · [Novedades](CHANGELOG.md)
+**Versión actual: 0.6.0** · [Novedades](CHANGELOG.md)
 
 ### Todo gratis
 
@@ -16,9 +16,10 @@ Todas las funciones son gratis y sin límites. La app muestra un anuncio chico a
 
 ### Qué hace Tita
 
-- 🗣️ **Recordatorios por voz y texto** — Entiende español natural: "tomar ibuprofeno cada 8 horas por 7 días".
+- 🗣️ **Recordatorios por voz y texto** — Entiende español natural: "tomar ibuprofeno cada 8 horas por 7 días". Te muestra lo que entendió antes de guardar.
+- 📋 **Todo tu día en una sola lista** — Remedios, turnos, rutinas y cumpleaños, por hora. Tocás el círculo y queda hecho.
 - 📸 **Desde una foto** — Sacale una foto a una receta o a un turno y Tita arma los recordatorios sola.
-- 💊 **Medicaciones con seguimiento** — Cada X horas, diario o semanal, con fecha de fin.
+- 💊 **Medicaciones con seguimiento** — Cada X horas, diario o semanal, con fecha de fin. Te dice por cuál toma vas.
 - 🔁 **Rutinas** — En los días y horarios que elijas.
 - 🎂 **Cumpleaños y aniversarios** — Te avisa todos los años.
 - ⏰ **Alarmas que no fallan** — Suenan con la app cerrada o después de reiniciar el teléfono.
@@ -34,7 +35,7 @@ Todas las funciones son gratis y sin límites. La app muestra un anuncio chico a
 
 ### Feedback
 
-Si encontrás un bug o tenés una sugerencia, abrí un issue:
+Desde la app: **Más › Enviar una idea o un problema**, sin registrarte. O abrí un issue acá:
 https://github.com/gabriel600r/tita-feedback/issues
 
 ### Política de privacidad
@@ -47,7 +48,7 @@ https://github.com/gabriel600r/tita-feedback/issues
 
 A reminder app with a grandma's soul. Warm, caring and always looking out for you.
 
-**Current version: 0.5.3** · [Changelog (Spanish)](CHANGELOG.md)
+**Current version: 0.6.0** · [Changelog (Spanish)](CHANGELOG.md)
 
 The app is in English and Spanish. Tita reads dates and times from a sentence ("every 8 hours", "May 15") only in Spanish for now: in English, you type or say the reminder and set the date and time with a tap.
 
@@ -57,7 +58,8 @@ Every feature is free, with no limits. The app shows a small ad at the bottom of
 
 ### What Tita does
 
-- 💊 **Medications with tracking** — Every X hours, daily or weekly, with an end date.
+- 📋 **Your whole day in one list** — Medicines, appointments, routines and birthdays, by time. Tap the circle and it's done.
+- 💊 **Medications with tracking** — Every X hours, daily or weekly, with an end date. It tells you which dose you are on.
 - 🔁 **Routines** — On the days and times you choose.
 - 🎂 **Birthdays and anniversaries** — A reminder every year.
 - ⏰ **Alarms that don't fail** — They ring even if the app is closed or the phone was restarted.
@@ -74,7 +76,7 @@ Every feature is free, with no limits. The app shows a small ad at the bottom of
 
 ### Feedback
 
-Found a bug or have an idea? Open an issue:
+From the app: **More › Send an idea or a problem**, with no sign-up. Or open an issue here:
 https://github.com/gabriel600r/tita-feedback/issues
 
 ### Privacy policy
