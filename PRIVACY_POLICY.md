@@ -1,6 +1,6 @@
 # Privacy Policy — Tita
 
-**Last updated:** October 1, 2026
+**Last updated:** December 22, 2026
 
 ## Introduction
 
@@ -8,7 +8,7 @@ Tita ("the App") is developed by EgeaINC. This Privacy Policy explains how we ha
 
 ## Your Reminders Stay on Your Device
 
-**EgeaINC does not collect, store, or receive your reminders or any other content you create in the App.** It is stored only on your device.
+**EgeaINC does not collect, store, or receive your reminders or any other content you create in the App.** It is stored only on your device. The only thing that reaches me is what you choose to write to me from “Send an idea or a problem” (see below).
 
 The App stores the following data **locally on your device only**:
 - **Reminders:** Titles, dates, categories, recurrence settings, and photos you attach to reminders (stored in a local SQLite database and in the App's private storage)
@@ -18,6 +18,18 @@ The App stores the following data **locally on your device only**:
 - **Preferences:** App settings like your name, notification style, alarm sound, quiet hours, and language (stored in the local database and in SharedPreferences)
 
 This data never leaves your device unless you export or share it yourself, and it is deleted when you uninstall the App.
+
+## Ideas and Problems You Send Me
+
+If you use More › “Send an idea or a problem”, or the “What is Tita missing?” card, the app sends to a server of mine at egeainc.com, over the internet and encrypted (HTTPS):
+- what you write in the message;
+- your WhatsApp or email, only if you add it (it is optional), so I can reply;
+- the app, the version, the language, whether you are PRO and whether it is an idea or a problem;
+- a random number the app creates the first time you send something, to count how many messages each phone sends and stop abuse. It is not your phone's identifier or your advertising ID.
+
+Nothing else is sent: no reminders, medications, birthdays, routines, notes or lists. There is no need to include anything about your health in the message. The server does not keep your IP address. It reaches me as a Telegram notification on my phone. The server deletes it after 30 days; a copy stays in my system while it helps me improve the app. I do not sell it or share it with anyone. If you want me to delete it, ask me the same way or in an issue.
+
+If you choose to post it on GitHub, you post it on GitHub yourself: anyone can see it there and GitHub's rules apply.
 
 ## Advertising
 
@@ -71,6 +83,7 @@ The App connects to the internet for:
 2. **Ads (free version only):** Loading ads from Google AdMob, as described above.
 3. **Updates:** Checking Google Play for a newer version of the App.
 4. **Voice input and text recognition:** As described above, when you use them.
+5. **Ideas and problems:** Sending me what you write from “Send an idea or a problem”, as described above.
 
 ## Permissions
 
@@ -84,7 +97,7 @@ The App requests the following Android permissions:
 - **Battery optimization exemption:** Requested to ensure alarms fire reliably on devices with aggressive battery management.
 - **Calendar:** Used only if you turn on "Device calendar", to show your calendar events next to your reminders.
 - **Biometrics:** Used only if you turn on the App lock.
-- **Internet:** Required for in-app purchases, ads in the free version, and update checks.
+- **Internet:** Required for in-app purchases, ads in the free version, update checks, and sending me ideas or problems.
 - **Advertising ID:** Used by Google AdMob to show ads in the free version.
 
 ## Children's Privacy
@@ -97,7 +110,7 @@ We may update this Privacy Policy from time to time. Changes will be posted on t
 
 ## Contact
 
-If you have questions about this Privacy Policy, please open an issue at:
+If you have questions about this Privacy Policy, write to me from More › “Send an idea or a problem” or open an issue at:
 https://github.com/gabriel600r/tita-feedback/issues
 
 ---
