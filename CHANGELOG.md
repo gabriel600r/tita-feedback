@@ -2,6 +2,10 @@
 
 Novedades de cada versión publicada en Google Play. Los textos son los mismos que Tita muestra dentro de la app.
 
+## 0.6.1
+
+- **Tita en inglés, completa** — Si usás Tita en inglés, la alarma, los avisos y el calendario ahora también están en inglés. En castellano todo sigue igual.
+
 ## 0.6.0
 
 - **Todo tu día en una sola lista** — Remedios, turnos, rutinas y cumpleaños, juntos y por hora. Cuando terminás algo, tocá el círculo y listo. Si te equivocaste, tocá "Deshacer".
