@@ -2,6 +2,13 @@
 
 Novedades de cada versión publicada en Google Play. Los textos son los mismos que Tita muestra dentro de la app.
 
+## 0.7.0
+
+- **Creá tus propias rutinas** — En "Más", "Rutinas", tocá "Crear mi rutina" y elegí el nombre, el ícono, los días y la hora. Después la podés cambiar, pausar o borrar.
+- **Arreglé cinco rutinas** — Tomar agua sonaba también de noche. Regar plantas, Limpieza semanal, Revisar mail y Llamar a familia no sonaban los días que decían. Si ya tenías alguna activada, tocala en "Rutinas": si quedó mal, te ofrezco corregirla.
+- **Cada varias horas, y de noche no** — Si una rutina se repite cada varias horas, ahora elegís desde qué hora y hasta qué hora suena.
+- **Con el nombre que vos quieras** — También les podés cambiar el nombre a las rutinas que ya venían. Así, en vez de "Medicación AM", te digo el nombre de tu remedio.
+
 ## 0.6.1
 
 - **Tita en inglés, completa** — Si usás Tita en inglés, la alarma, los avisos y el calendario ahora también están en inglés. En castellano todo sigue igual.
