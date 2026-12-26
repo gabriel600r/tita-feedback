@@ -2,6 +2,10 @@
 
 Novedades de cada versión publicada en Google Play. Los textos son los mismos que Tita muestra dentro de la app.
 
+## 0.7.1
+
+- **De noche, sin ruido** — El "Horario de no molestar" no hacía nada, y ya lo arreglé. En "Más", "Ajustes", prendé "Avisar sin sonido en este horario" y elegí las horas: ahí los recordatorios se ven, pero no suenan. Los de Salud suenan siempre.
+
 ## 0.7.0
 
 - **Creá tus propias rutinas** — En "Más", "Rutinas", tocá "Crear mi rutina" y elegí el nombre, el ícono, los días y la hora. Después la podés cambiar, pausar o borrar.

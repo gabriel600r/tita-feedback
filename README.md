@@ -8,7 +8,7 @@
 
 Tu asistente de recordatorios con alma de abuela. Cariñosa, atenta y siempre pendiente de vos.
 
-**Versión actual: 0.7.0** · [Novedades](CHANGELOG.md)
+**Versión actual: 0.7.1** · [Novedades](CHANGELOG.md)
 
 ### Todo gratis
 
@@ -23,6 +23,7 @@ Todas las funciones son gratis y sin límites. La app muestra un anuncio chico a
 - 🔁 **Rutinas** — Las que ya vienen o las tuyas, con tu nombre y tu ícono, en los días y horarios que elijas. Si se repite cada varias horas, elegís desde y hasta qué hora suena.
 - 🎂 **Cumpleaños y aniversarios** — Te avisa todos los años.
 - ⏰ **Alarmas que no fallan** — Suenan con la app cerrada o después de reiniciar el teléfono.
+- 🌙 **Horario de no molestar** — Si lo prendés, en ese horario los avisos se ven sin sonar. Los de Salud suenan siempre.
 - 🛒 **Listas de compras** — Con widget y para compartir por WhatsApp.
 - 📝 **Notas** — Fijá arriba lo importante.
 - 📅 **Calendario** — Tus recordatorios mes a mes y, si querés, los eventos de tu teléfono.
@@ -48,7 +49,7 @@ https://github.com/gabriel600r/tita-feedback/issues
 
 A reminder app with a grandma's soul. Warm, caring and always looking out for you.
 
-**Current version: 0.7.0** · [Changelog (Spanish)](CHANGELOG.md)
+**Current version: 0.7.1** · [Changelog (Spanish)](CHANGELOG.md)
 
 The app is in English and Spanish. Tita reads dates and times from a sentence ("every 8 hours", "May 15") only in Spanish for now: in English, you type or say the reminder and set the date and time with a tap.
 
@@ -63,6 +64,7 @@ Every feature is free, with no limits. The app shows a small ad at the bottom of
 - 🔁 **Routines** — The ones included or your own, with your name and icon, on the days and times you choose. If one repeats every few hours, you choose when it starts and stops ringing.
 - 🎂 **Birthdays and anniversaries** — A reminder every year.
 - ⏰ **Alarms that don't fail** — They ring even if the app is closed or the phone was restarted.
+- 🌙 **Do not disturb hours** — Turn them on and reminders show without ringing during those hours. Health reminders always ring.
 - 🛒 **Shopping lists** — With a home screen widget, shareable on WhatsApp.
 - 📝 **Notes** — Pin what matters to the top.
 - 📅 **Calendar** — Your reminders month by month and, if you want, your phone's events.
